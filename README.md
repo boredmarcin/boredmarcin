@@ -1,6 +1,10 @@
 # Hi, I'm Marcin
 
-I make small, native Mac apps and self-hosted tools, and release them as open source. Based in Warsaw, Poland. More at [boredmarcin.com](https://boredmarcin.com).
+I'm a developer and maker from Warsaw, Poland. By day I build websites and online stores. The rest of the time I make the tools I want to use myself: native Mac apps, small self-hosted web apps, and features for [RAWmakase](https://github.com/pch/rawmakase), an open source RAW photo editor.
+
+I like software that is simple, does one job well and keeps your data with you.
+
+Swift and SwiftUI, Rust, PHP · [boredmarcin.com](https://boredmarcin.com) · [@boredmarcin on X](https://x.com/boredmarcin)
 
 ## Featured projects
 
